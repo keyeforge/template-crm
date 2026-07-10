@@ -1,0 +1,3 @@
+# 本机部署日志（JSON Lines，每行一条记录；由 deploy.sh 追加，勿提交 git）
+{"host":"10.192.3.74","path":"/root/web/nodemp","frontend_port":8080,"directus_port":8055,"public_url":"http://10.192.3.74:8080","mode":"first","initialized":true,"deployed_at":"2026-07-07T09:00:00.000Z"}
+{"host":"10.192.3.74","path":"/root/web/nodemp","frontend_port":8080,"directus_port":8055,"public_url":"http://10.192.3.74:8080","mode":"frontend","initialized":false,"deployed_at":"2026-07-08T02:30:00.000Z"}

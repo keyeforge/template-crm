@@ -1,0 +1,30 @@
+{
+  "name": "nodemp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "directus": "directus start",
+    "directus:bootstrap": "directus bootstrap",
+    "dev:directus": "directus start",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "deploy": "bash scripts/deploy.sh release",
+    "deploy:frontend": "bash scripts/deploy.sh frontend",
+    "deploy:first": "bash scripts/deploy.sh first",
+    "deploy:full": "bash scripts/deploy.sh full",
+    "deploy:migrate": "bash scripts/deploy.sh migrate",
+    "deploy:check": "bash scripts/pre-deploy-check.sh",
+    "sync:push": "bash scripts/sync.sh push",
+    "sync:pull": "bash scripts/sync.sh pull",
+    "schema:snapshot": "bash scripts/generate-snapshot.sh",
+    "db:init": "bash scripts/init-db.sh --local",
+    "db:migrate": "bash scripts/migrate-db.sh --local",
+    "db:backup": "bash scripts/backup-db.sh"
+  },
+  "dependencies": {
+    "directus": "11.17.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
