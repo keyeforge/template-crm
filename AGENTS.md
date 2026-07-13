@@ -110,7 +110,7 @@ nodemp/
         │   ├── menuRoutes.tsx      # 侧边栏菜单与 access 规则
         │   ├── dataScope.ts        # 数据范围选项与受控集合
         │   ├── table.ts            # ProTable 通用 search 配置
-        │   ├── customer.ts / contact.ts / opportunity.ts / quote.ts
+        │   ├── customer.ts         # 跟进类型等枚举（followUpType）
         │
         ├── layouts/
         │   └── AdminLayout.tsx     # ProLayout 壳层、菜单过滤、退出登录

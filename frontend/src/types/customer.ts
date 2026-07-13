@@ -1,24 +1,3 @@
-export type CustomerStatus = 'potential' | 'following' | 'deal' | 'lost'
-
-export type CustomerLevel = 'normal' | 'important' | 'vip'
-
-export type CustomerSource =
-  | 'website'
-  | 'referral'
-  | 'exhibition'
-  | 'ads'
-  | 'telemarketing'
-  | 'other'
-
-export type CustomerIndustry =
-  | 'it'
-  | 'manufacturing'
-  | 'finance'
-  | 'education'
-  | 'retail'
-  | 'healthcare'
-  | 'other'
-
 export interface Customer {
   id: number
   name: string
@@ -26,10 +5,6 @@ export interface Customer {
   contact_name?: string | null
   phone?: string | null
   email?: string | null
-  industry?: CustomerIndustry | null
-  source?: CustomerSource | null
-  level?: CustomerLevel | null
-  status?: CustomerStatus | null
   owner_id?: string | null
   owner_name?: string | null
   address?: string | null

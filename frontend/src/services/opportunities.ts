@@ -20,7 +20,6 @@ export interface OpportunityListParams {
   pageSize?: number
   name?: string
   customer_id?: number
-  stage?: string
   owner_name?: string
 }
 
@@ -44,10 +43,6 @@ function buildOpportunityFilter(params: OpportunityListParams) {
 
   if (hasFilterValue(params.customer_id)) {
     filter.customer_id = { _eq: Number(params.customer_id) }
-  }
-
-  if (hasFilterValue(params.stage)) {
-    filter.stage = { _eq: String(params.stage) }
   }
 
   if (hasFilterValue(params.owner_name)) {

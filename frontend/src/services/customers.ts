@@ -7,13 +7,7 @@ import {
   updateItem,
 } from '@directus/sdk'
 import { directus } from '@/services/directus'
-import type {
-  Customer,
-  CustomerInput,
-  CustomerLevel,
-  CustomerSource,
-  CustomerStatus,
-} from '@/types/customer'
+import type { Customer, CustomerInput } from '@/types/customer'
 
 export interface CustomerListParams {
   current?: number
@@ -21,9 +15,6 @@ export interface CustomerListParams {
   name?: string
   company?: string
   phone?: string
-  status?: CustomerStatus
-  level?: CustomerLevel
-  source?: CustomerSource
 }
 
 export interface CustomerListResult {
@@ -48,18 +39,6 @@ function buildCustomerFilter(params: CustomerListParams) {
 
   if (hasFilterValue(params.phone)) {
     filter.phone = { _icontains: String(params.phone).trim() }
-  }
-
-  if (hasFilterValue(params.status)) {
-    filter.status = { _eq: params.status }
-  }
-
-  if (hasFilterValue(params.level)) {
-    filter.level = { _eq: params.level }
-  }
-
-  if (hasFilterValue(params.source)) {
-    filter.source = { _eq: params.source }
   }
 
   return Object.keys(filter).length > 0 ? filter : undefined

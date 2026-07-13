@@ -1,5 +1,3 @@
-export type QuoteStatus = 'draft' | 'sent' | 'accepted' | 'rejected' | 'expired'
-
 export interface Quote {
   id: number
   quote_no: string
@@ -8,7 +6,6 @@ export interface Quote {
   contact_id?: number | null
   title: string
   total_amount?: number | null
-  status?: QuoteStatus | null
   valid_until?: string | null
   owner_id?: string | null
   owner_name?: string | null

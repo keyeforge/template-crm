@@ -32,7 +32,6 @@ export interface QuoteListParams {
   title?: string
   customer_id?: number
   opportunity_id?: number
-  status?: string
   owner_name?: string
 }
 
@@ -64,10 +63,6 @@ function buildQuoteFilter(params: QuoteListParams) {
 
   if (hasFilterValue(params.opportunity_id)) {
     filter.opportunity_id = { _eq: Number(params.opportunity_id) }
-  }
-
-  if (hasFilterValue(params.status)) {
-    filter.status = { _eq: String(params.status) }
   }
 
   if (hasFilterValue(params.owner_name)) {
