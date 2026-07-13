@@ -15,3 +15,5 @@ frontend/dist/
 !.claude/logs/.gitkeep
 
 .DS_Store
+.cursor/
+
